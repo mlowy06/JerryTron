@@ -61,7 +61,7 @@ jobs:
 
       - name: Build
         run: |
-          cmake -B build -DPLUGIN_VERSION=${{ inputs.version }} -DCOPY_AFTER_BUILD=OFF
+          cmake -B build -D PLUGIN_VERSION=${{ inputs.version }} -DCOPY_AFTER_BUILD=OFF
           cmake --build build --config Release --target JerryTron_VST3
 
       - name: Zip VST3
