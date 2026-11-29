@@ -13,7 +13,7 @@ Go to [**Releases**](../../releases/latest) and download the file for your compu
 2. Follow the installer.
 3. Quit and reopen GarageBand (or your DAW).
 4. In GarageBand, make sure **Settings → Audio/MIDI → Enable Audio Units** is checked.
-5. On your guitar track: **Plug-ins → Audio Units → PersonalPlugins → JerryTron**.
+5. On your guitar track: **Plug-ins → Audio Units → JerryTron → JerryTron**.
    Drag it above Amp Designer so it sits before the amp, like a real pedal.
 
 **Windows**
