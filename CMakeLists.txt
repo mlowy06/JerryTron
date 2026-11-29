@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.22)
 
 # ---- Change these to rename the plugin -------------------------------------
 set(PLUGIN_NAME  "JerryTron"        CACHE STRING "Name shown in GarageBand / your DAW")
-set(PLUGIN_MAKER "PersonalPlugins"    CACHE STRING "Maker name shown in the Audio Units menu")
+set(PLUGIN_MAKER "JerryTron"    CACHE STRING "Maker name shown in the Audio Units menu")
 # -----------------------------------------------------------------------------
 
 if(NOT DEFINED PLUGIN_VERSION)
